@@ -1,0 +1,99 @@
+
+.bgFooter{
+    background-color: #0A0A0A;
+
+    
+  background-image:
+    radial-gradient(circle at 50% 20%, #1D1109, transparent 30%),
+    radial-gradient(circle at 50% 80%, #1D1109, transparent 30%);
+
+    /* linear-gradient(90deg, rgba(255, 255, 255, 0.15) .1px, transparent 1px); */
+
+  background-size:
+    cover,
+    cover,
+    60px 60px,
+    60px 60px;
+
+  background-repeat:
+    no-repeat,
+    no-repeat,
+
+    repeatو
+    repeat;
+}
+
+.bgOrange{
+    background-color: #FF6100;
+}
+
+.colorGrayLight{
+    color: #646464;
+}
+
+.fsS{
+    font-size: 14px;
+}
+.fsS2{
+    font-size: 10px;
+}
+
+.w-h{
+    width: 10px;
+    height: 10px;
+}
+.bgGrayInput{
+    background-color: #161616;
+    transition: all .3s;
+}
+.bgGrayInput:hover{
+    background-color: orangered;
+    transform: scale(1.1);
+}
+.colorGraylight{
+    color: #919191;
+}
+
+.lineAfter::before{
+    content:'' ;
+    display: inline-block;
+    width: 50px;
+    height: 3px;
+
+    background-color: rgb(255, 149, 0);
+    margin-left: 10px;
+    vertical-align: middle;
+
+}
+
+.bgInput{
+    background-color: #161616;
+}
+
+.noBullets{
+    list-style: none;
+}
+
+.hoverI i{
+    transition: all .4s ease;
+    opacity: 0;
+    color: #FF6100;
+}
+.hoverI:hover i{
+    margin-inline: 14px;
+    opacity: 1;
+}
+
+.noWrap{
+    white-space: nowrap;
+}
+
+.borderBottom{
+    border-bottom: .8px solid #3b3b3b;
+}
+.borderTop{
+    border-top: .8px solid #3b3b3b;
+}
+.textOrange{
+     color: #FF6100;
+}

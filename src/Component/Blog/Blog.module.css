@@ -1,0 +1,180 @@
+
+.w-1 {
+  width: 15%;
+}
+
+.fsS {
+  font-size: 12px;
+}
+
+.fs12 {
+  font-size: 12px;
+}
+
+.fs14 {
+  font-size: 14px;
+}
+
+.fsLg {
+  font-size: 4rem;
+}
+
+
+
+.colorOrang {
+  color: #f9a216d3;
+}
+
+.bgOrang {
+  background-color: #ffb33837;
+}
+
+.colorgL {
+  color: #646464;
+}
+
+.bgGray {
+  background-color: #0A0A0A;
+}
+
+.bgGrayInput {
+  background-color: #161616 !important;
+}
+
+.bg-orang-light {
+  background-color: rgba(255, 68, 0, 0.095);
+  border: 1px solid rgba(255, 68, 0, 0.658);
+}
+
+.bgOrangColor {
+  background: linear-gradient(to right, #ef7432, #ff742a);
+}
+
+.bgCard {
+  background-color: #161616;
+}
+
+
+.gridSection {
+  height: 50vh;
+  background-color: #0A0A0A;
+
+  background-image:
+    radial-gradient(circle at 15% 40%, #3c221071, transparent 15%),
+    radial-gradient(circle at 50% 60%, #1D1109, transparent 30%),
+    radial-gradient(circle at 80% 70%, #2a160b, transparent 10%),
+    linear-gradient(rgba(255, 255, 255, 0.15) 0.1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.15) 0.1px, transparent 1px);
+
+  background-size:
+    cover,
+    cover,
+    cover,
+    60px 60px,
+    60px 60px;
+
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat;
+}
+
+.backGimgAPI img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.imageHover:hover .backGimgAPI img {
+  transform: scale(1.1);
+}
+
+
+.buttonBg {
+  border: 1px solid #58575753;
+  background-color: #161616;
+  padding-block: 4px;
+  color: rgb(184, 180, 180);
+  transition: all 0.3s;
+}
+
+.buttonBg:hover {
+  border: 1px solid rgba(255, 166, 0, 0.455);
+}
+
+.hoverOrangeh3 h3 {
+  transition: all 0.4s ease;
+  color: gray;
+}
+
+.hoverOrangeh3:hover h3 {
+  color: orange;
+}
+
+.scalBackGround {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scalBackGround:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.arrowOrange {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.5px solid rgba(163, 163, 163, 0.147);
+  border-radius: 50%;
+  background-color: rgba(255, 68, 0, 0.095);
+  transition: all 1s ease;
+  cursor: pointer;
+}
+
+.arrow:hover .arrowOrange {
+  background-color: orange;
+}
+
+/* ================================================= */
+.borderDev {
+  border: 1px solid #2d2d2d;
+}
+
+.borderBtton {
+  border-bottom: 1px solid #1E1E1E;
+}
+
+.borderB {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #1E1E1E;
+}
+
+.pTop {
+  padding-top: 7rem;
+}
+
+.spanZ {
+  padding: 1rem;
+  z-index: 300;
+}
+
+.a {
+  position: relative;
+}
+
+.lineClamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.op0{
+  background-color: rgba(0, 0, 0, 0.175);
+}
+

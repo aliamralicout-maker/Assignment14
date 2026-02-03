@@ -1,0 +1,101 @@
+li{
+    list-style: none;
+    cursor: pointer;
+}
+
+.w-18{
+    width: 18rem;
+}
+
+.bg-color{
+    background-color: #161616;
+}
+.bg-orang-color{
+    background:linear-gradient(to right,#ef7432,#F64C00) ;
+}
+.gold-color{
+    color: #ED9624;
+}
+.gray-color{
+    color:#6d6d6de2;
+}
+
+.boreder-gray{
+    border: 1px solid rgba(128, 128, 128, 0.275);
+}
+
+.w-1{
+    width: 3rem;
+}
+.w-s{
+    font-size: 10px !important;
+}
+
+.bg-nave{
+    background-color: #161616;
+}
+.bg-side{
+    background-color: #242424;
+}
+.z100{
+    z-index: 300;
+}
+.z200{
+    z-index: 200;
+}
+
+.bgOrange{
+    background-color: #eb5b0d;
+}
+
+.activeLi{
+    background-color: #422512a4;
+    color: #F85100;
+    border: .5px solid #66391b;
+}
+
+.active {
+  transform: translatey(0);
+  transition: all 0.5s ease;
+}
+.dNone {
+  transform: translatey(-100%);
+  transition: all 0.5s ease;
+}
+
+
+
+#hiddenSidbar{
+    display: none !important;
+}
+#hiddennavbar{
+    display: block;
+}
+
+.active{
+    display: none;
+}
+
+
+@media (max-width: 767px) { 
+  #hiddenSidbar{
+    display: flex !important;
+    background-color: #161616;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1200;
+}
+#hiddennavbar{
+    display: none;
+}
+#z{
+    display: flex !important;
+}
+
+.x{
+    display: none;
+}
+
+}

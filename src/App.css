@@ -1,0 +1,10 @@
+#root {
+  text-align: right;
+  direction: rtl;
+}
+.bg-color{
+    background-color: #161616;
+}
+.bg-orang-color{
+    background:linear-gradient(to right,#ef7432,#ff742a) ;
+}
